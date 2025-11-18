@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+main{ 
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    
+    button{ 
+        padding: 10px 20px;
+        font-size: 20px;
+        background-color: mediumvioletred;
+        color: white;
+        border-radius: 1rem;
+        border: none;
+        cursor: pointer;
+        z-index: 1;
+    }
+    button:active{ 
+        scale: 0.97;
+    }
+}
